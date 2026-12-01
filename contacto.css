@@ -1,0 +1,25 @@
+.contacto-contenedor {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 55px 24px;
+    text-align: center;
+}
+
+.contacto-contenedor h1 {
+    margin: 12px 0;
+}
+
+.contacto-contenedor > p {
+    margin: 18px 0 26px;
+    line-height: 1.6;
+}
+
+.contacto-nota a {
+    color: var(--color-acento);
+}
+
+@media (max-width: 600px) {
+    .contacto-contenedor {
+        padding: 36px 5%;
+    }
+}
